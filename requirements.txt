@@ -1,0 +1,8 @@
+# Libraries used by hotel_cancellation_prediction.ipynb (versions it was tested with).
+# All of them come pre-installed in Google Colab and Anaconda.
+# Python 3.13.5
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+seaborn==0.13.2
